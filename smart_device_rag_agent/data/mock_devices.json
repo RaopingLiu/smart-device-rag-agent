@@ -1,0 +1,32 @@
+{
+  "SN1001": {
+    "device_id": "SN1001",
+    "product_name": "SmartHub G1 智能网关",
+    "online_status": "offline",
+    "last_seen": "2026-06-10 01:30:00",
+    "signal_strength": "weak",
+    "firmware_version": "1.2.3",
+    "battery_level": null,
+    "recent_event": "Wi-Fi reconnect failed after firmware update"
+  },
+  "SN1002": {
+    "device_id": "SN1002",
+    "product_name": "TempSense T2 温湿度传感器",
+    "online_status": "unstable",
+    "last_seen": "2026-06-10 02:12:00",
+    "signal_strength": "weak",
+    "firmware_version": "2.0.1",
+    "battery_level": 18,
+    "recent_event": "Low battery warning reported twice in 24 hours"
+  },
+  "SN1003": {
+    "device_id": "SN1003",
+    "product_name": "LightCtrl L1 智能灯控器",
+    "online_status": "online",
+    "last_seen": "2026-06-10 03:05:00",
+    "signal_strength": "strong",
+    "firmware_version": "1.5.0",
+    "battery_level": null,
+    "recent_event": "No abnormal event"
+  }
+}

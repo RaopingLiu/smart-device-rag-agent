@@ -1,0 +1,15 @@
+.env
+**/.env
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.adk/
+**/.adk/
+.cache/
+storage/
+*.faiss
+*.index
+*.db
+*.sqlite
+*.log
